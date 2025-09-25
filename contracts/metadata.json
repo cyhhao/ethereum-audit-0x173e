@@ -1,0 +1,12 @@
+{
+  "contractName": "StakingRewards",
+  "compilerVersion": "v0.8.16+commit.07a7930e",
+  "optimizationUsed": true,
+  "runs": 200,
+  "evmVersion": "london",
+  "library": "",
+  "licenseType": "",
+  "proxy": "0",
+  "implementation": "",
+  "swarmSource": ""
+}

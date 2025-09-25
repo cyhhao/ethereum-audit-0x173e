@@ -1,0 +1,16 @@
+{
+  "contractName": "DSPauseProxy",
+  "compilerVersion": "v0.5.12+commit.7709ece9",
+  "optimizationUsed": false,
+  "runs": 200,
+  "evmVersion": "Default",
+  "library": "",
+  "licenseType": "GNU GPLv3",
+  "proxy": "1",
+  "implementation": "0x3f8650250df9a3ef830c72720b5bb30b425b92b0",
+  "swarmSource": "bzzr://1aaf44b09961e5d78dcb89db50ece2cf99b6310af3657880f30921c1a292db53",
+  "proxyInfo": {
+    "isProxy": true,
+    "implementation": "0x3f8650250df9a3ef830c72720b5bb30b425b92b0"
+  }
+}
